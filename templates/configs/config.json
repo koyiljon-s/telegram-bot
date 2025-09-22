@@ -1,0 +1,7 @@
+{
+	"tg-bot": {
+		"models_dir": "./models",
+		"model_name": "linear_regression.v0.0.1-250101",
+		"threshold": 0.5
+	}
+}
